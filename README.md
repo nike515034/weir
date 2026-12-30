@@ -1,10 +1,10 @@
 # Weir
 
-A cross-platform intercepting HTTP/HTTPS proxy for security testing of websites and apps you are authorised to test. One `weir.jar` for Windows, Linux and macOS (macOS is not tested yet).
+A cross-platform intercepting HTTP/HTTPS proxy for security testing of websites and apps you are authorised to test. One `weir.jar` runs on Windows, Linux and macOS.
 
 ![Traffic page](docs/traffic.png)
 
-Status: version 0.1.0. The interface is tested on Windows with Java 16 and 21, and the proxy engine on Linux with Java 21. It has not been tried on macOS yet. Clients can connect to Weir over HTTP/1.x only.
+Status: version 0.1.0. The interface is tested on Windows with Java 16 and 21, and the proxy engine on Linux with Java 21. It has also been tried on macOS and works normally. Clients can connect to Weir over HTTP/1.x only.
 
 Only test systems you own or have written permission to test.
 
